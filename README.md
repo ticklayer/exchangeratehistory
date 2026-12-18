@@ -3,6 +3,8 @@
 [![Canonical Site](https://img.shields.io/badge/web-exchangeratehistory.com-0b4f6c)](https://www.exchangeratehistory.com)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-0f766e)](https://www.exchangeratehistory.com/mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticklayer-exchangeratehistory-05b72d5a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticklayer-exchangeratehistory-05b72d5a)
+
 
 Official historical foreign-exchange reference rates from the ECB and Federal Reserve H.10 (1971-present), exact-date currency conversions, trade-weighted US dollar indexes, pre-Euro legacy currencies, commercial JSON/CSV FX API, and a free remote MCP server.
 
