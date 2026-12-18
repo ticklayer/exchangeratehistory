@@ -1,0 +1,12 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["ticklayer"],
+  "name": "ExchangeRateHistory.com",
+  "identifier": "com.exchangeratehistory/exchangeratehistory",
+  "homepage": "https://www.exchangeratehistory.com",
+  "endpoint": "https://www.exchangeratehistory.com/mcp",
+  "transport": "streamable-http",
+  "license": "MIT",
+  "categories": ["finance", "data", "economics", "accounting"],
+  "description": "Zero-install remote MCP server for official historical foreign-exchange reference rates from the ECB and Federal Reserve H.10 (1971-present), exact-date currency conversions, IRS/FBAR tax-period rates, US dollar trade-weighted indexes, and pre-Euro legacy currencies (DEM, FRF, ITL, ESP, NLG)."
+}
