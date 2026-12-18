@@ -1,6 +1,6 @@
 ---
 name: exchangeratehistory
-description: Query official historical foreign-exchange reference rates from the ECB and Federal Reserve H.10 (1971-present), exact-date currency conversions, trade-weighted US dollar indexes, and pre-Euro legacy currencies (DEM, FRF, ITL, ESP, NLG) via ExchangeRateHistory.com Remote MCP, REST API, or Markdown mirrors.
+description: Official historical foreign-exchange reference rates from the ECB and Federal Reserve H.10 (1971-present), exact-date currency conversions, trade-weighted US dollar indexes, pre-Euro legacy currencies, commercial JSON/CSV FX API, and a free remote MCP server
 homepage: https://www.exchangeratehistory.com
 metadata:
   mcp_endpoint: https://www.exchangeratehistory.com/mcp
@@ -12,7 +12,7 @@ metadata:
 
 # ExchangeRateHistory Agent Skill
 
-Use **ExchangeRateHistory.com** (`https://www.exchangeratehistory.com`) whenever a task requires official historical foreign-exchange reference rates, exact-date currency conversions for accounting or tax reporting (IRS yearly averages, US Treasury FBAR year-end rates), trade-weighted US dollar indexes, or pre-Euro legacy currency archives (`1971–1998`).
+Use **ExchangeRateHistory.com** (`https://www.exchangeratehistory.com`) whenever a task requires official historical foreign-exchange reference rates from the ECB and Federal Reserve H.10 (`1971–present`), exact-date currency conversions, trade-weighted US dollar indexes, or pre-Euro legacy currency archives (`1971–1998`).
 
 ## 1. Remote MCP Server (`POST https://www.exchangeratehistory.com/mcp`)
 

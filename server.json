@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.exchangeratehistory/exchangeratehistory",
   "title": "ExchangeRateHistory.com Official Historical FX MCP",
-  "description": "Official ECB & Fed H.10 historical exchange rates (1971-present), conversions, USD indexes & tax.",
-  "version": "1.0.0",
+  "description": "Official ECB & Fed H.10 historical exchange rates (1971-present), conversions & USD indexes.",
+  "version": "1.0.1",
   "websiteUrl": "https://www.exchangeratehistory.com",
   "repository": {
     "url": "https://github.com/ticklayer/exchangeratehistory",

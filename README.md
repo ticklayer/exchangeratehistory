@@ -4,7 +4,7 @@
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-0f766e)](https://www.exchangeratehistory.com/mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
-Independent historical foreign-exchange and official reference-rate archive covering **33 major currencies (`1971–present`)**, **ECB euro reference tables (`1999–present`)**, **Federal Reserve H.10 noon buying rates**, **IRS yearly average & US Treasury FBAR year-end tax-reporting rates**, **trade-weighted US dollar indexes**, and **pre-Euro legacy currencies (`DEM`, `FRF`, `ITL`, `ESP`, `NLG`, `1971–1998`)**.
+Official historical foreign-exchange reference rates from the ECB and Federal Reserve H.10 (1971-present), exact-date currency conversions, trade-weighted US dollar indexes, pre-Euro legacy currencies, commercial JSON/CSV FX API, and a free remote MCP server.
 
 ---
 
@@ -57,9 +57,3 @@ npx skills add ticklayer/exchangeratehistory
 - **Commercial API & x402 Discovery:** `https://www.exchangeratehistory.com/.well-known/x402`
 - **llms.txt / llms-full.txt:** `https://www.exchangeratehistory.com/llms.txt`
 - **Markdown Mirrors:** Append `.md` to any public page (e.g. `/usd-to-eur.md`, `/annual/2026.md`)
-
----
-
-## Disclaimer
-
-ExchangeRateHistory.com is an independent historical foreign-exchange and official reference-rate archive. Published exchange rates, currency conversions, and tax-period averages are provided for informational, accounting-reference, and research purposes only and do not constitute tax, legal, accounting, or investment advice. Displayed benchmarks reflect official central-bank and government reference releases (ECB, Federal Reserve H.10, US Treasury, and IRS) and exclude retail bank wire spreads, card network markups, and transfer fees.
